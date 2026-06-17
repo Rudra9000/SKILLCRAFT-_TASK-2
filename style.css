@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+}
+
+.stopwatch-container {
+    background: rgba(30, 41, 59, 0.7);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    width: 400px;
+}
+
+h1 {
+    font-size: 2rem;
+    letter-spacing: 4px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+}
+
+.display {
+    font-size: 3.2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    flex: 1;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.start { background: #22c55e; color: white; }
+.pause { background: #eab308; color: white; }
+.lap { background: #38bdf8; color: white; }
+.reset { background: #ef4444; color: white; }
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+.btn:disabled {
+    background: #475569;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+.laps-box {
+    margin-top: 20px;
+    max-height: 200px;
+    overflow-y: auto;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+.laps-box h3 {
+    margin-bottom: 10px;
+    color: #94a3b8;
+    font-size: 1rem;
+}
+
+#lapsList {
+    list-style: none;
+}
+
+#lapsList li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 15px;
+    background: rgba(15, 23, 42, 0.5);
+    margin-bottom: 5px;
+    border-radius: 5px;
+    font-size: 0.95rem;
+}
+
+#lapsList li span {
+    color: #38bdf8;
+}
